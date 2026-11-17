@@ -4,10 +4,12 @@
     "label": "PhD Student",
     "email": "mrifkikurniawan17@gmail.com",
     "url": "https://mrifkikurniawan.github.io/",
-    "summary": "PhD Student with interest in continual learning, representation learning, and vision-language models.",
+    "summary": "PhD student exploring continual learning—drawing inspiration from human developmental learning to teach AI how to learn from continuous streaming data in a natural, human-like way.",
     "location": {
+      "address": "Wegmans Hall 2305",
       "city": "Rochester",
       "region": "NY",
+      "country": "USA",
       "countryCode": "US",
       "postalCode": "14627"
     },
@@ -33,7 +35,7 @@
       "startDate": "2024-08",
       "endDate": "Present",
       "location": "Rochester, USA",
-      "summary": "Working on shape-bias for domain generalization and continual learning. Supervisor: Prof. Christopher Kanan.",
+      "summary": "Exploring developmentally-inspired continual learning: teaching models to learn from non-stop data streams in a human-like way without forgetting past knowledge. Advised by Prof. Christopher Kanan.",
       "courses": [
         "End-to-end Deep Learning"
       ]
@@ -65,6 +67,14 @@
     }
   ],
   "work": [
+    {
+      "name": "University of Rochester",
+      "position": "Teaching Assistant - End-to-End Deep Learning (CSC 277/477)",
+      "startDate": "2026-08",
+      "endDate": "2026-12",
+      "location": "Rochester, USA",
+      "summary": "Teaching assistant for undergraduate and graduate level End-to-End Deep Learning (CSC 277/477)."
+    },
     {
       "name": "GoTo Group",
       "position": "Senior Data Scientist",

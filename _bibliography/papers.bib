@@ -3,6 +3,20 @@
 
 @string{aps = {American Physical Society,}}
 
+@inproceedings{tran2026safetyillusion,
+  abbr={ICML-W},
+  title={The Safety Illusion of Greedy Decoding: Diagnosing Booster's Compliant Leakage and a Phase-2 Mitigation},
+  author={Tran, Tung Lam and Kurniawan, Muhammad Rifki and Kanan, Christopher},
+  abstract={Alignment-phase defenses against harmful fine-tuning attacks, such as the state-of-the-art Booster, are appealing because they pay a single upfront cost. We identify an overlooked failure mode of this method, compliant leakage: the defended model looks safe under greedy decoding but breaks down under stochastic sampling, the regime in which deployed LLMs operate. The cause is that probability mass silently drains from refusal tokens to compliant tokens after the attack while the argmax is preserved, a redistribution invisible to per-token single-step meta-regularizers. We propose a simple fine-tuning-phase defense that directly supervises this leakage across the full multi-step attack trajectory, and show it consistently reduces harmfulness under stochastic sampling. Our findings argue that an HFTA-robust model must also be safe under such regime.},
+  booktitle={ICML Workshop on Agents in the Wild (AIWILD)},
+  year={2026},
+  dimensions={true},
+  selected={false},
+  bibtex_show={true},
+  pdf={https://openreview.net/pdf?id=IfRzPgnO68},
+  html={https://icml.cc/virtual/2026/67928}
+}
+
 @article{kurniawan2024evoprompt,
   abbr={AAAI},
   title={Evolving Parameterized Prompt Memory for Continual Learning},
@@ -57,6 +71,8 @@
   selected={true},
   bibtex_show={true},
   preview={online_cl_sslad.svg},
+  award_name={🥉 3rd Place Winner},
+  award={3rd Place Solution for ICCV 2021 Workshop SSLAD Track 3A Continual Object Classification},
   code={https://github.com/mrifkikurniawan/sslad},
   slides={https://intip.in/pptxjtusslad3a},
   google_scholar_id={2osOgNQ5qMEC},
