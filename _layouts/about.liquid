@@ -56,6 +56,14 @@ layout: default
       {% include news.liquid limit=true %}
     {% endif %}
 
+    <!-- Latest posts -->
+    {% if page.latest_posts and page.latest_posts.enabled %}
+      <h2>
+        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">Latest Posts</a>
+      </h2>
+      {% include latest_posts.liquid %}
+    {% endif %}
+
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>
@@ -64,13 +72,11 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
-    <!-- Latest posts -->
-    {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">Latest Posts</a>
-      </h2>
-      {% include latest_posts.liquid %}
-    {% endif %}
+    <!-- Teaching Experience -->
+    <h2>Teaching Experience</h2>
+    <ul>
+      <li><strong>Teaching Assistant</strong>, End-to-End Deep Learning (CSC 277/477), University of Rochester — <em>Fall 2026</em></li>
+    </ul>
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
       {% include newsletter.liquid center=true %}
